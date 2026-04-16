@@ -141,7 +141,6 @@ lib/
 |---|---|
 | **Availability** | Full-time / Part-time |
 | **Status** | Individual Developer |
-| **WhatsApp** | +91 XXXXXXXXXX |
 | **AI Tools** | Cursor (primary), GitHub Copilot |
 | **Platform** | Android (iOS-compatible code) |
 
